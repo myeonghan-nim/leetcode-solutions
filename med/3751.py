@@ -6,9 +6,6 @@ class Solution:
 
         for n in range(num1, num2 + 1):
             s = str(n)
-            if len(s) < 2:
-                continue
-
             for i in range(1, len(s) - 1):
                 if (s[i] > s[i - 1] and s[i] > s[i + 1]) or (s[i] < s[i - 1] and s[i] < s[i + 1]):
                     count += 1

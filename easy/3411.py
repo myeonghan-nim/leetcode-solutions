@@ -3,11 +3,6 @@ from math import isqrt
 
 class Solution:
     def maxLength(self, nums: List[int]) -> int:
-        n = len(nums)
-
-        if n == 1:
-            return 1 if nums[0] == 1 else 0
-
         maximum = max(nums)
 
         spf = list(range(maximum + 1))
