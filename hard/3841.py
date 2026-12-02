@@ -1,5 +1,5 @@
 class Solution:
-    def palindromePath(self, n: int, edges: list[list[int]], s: str, queries: list[str]) -> list[bool]:
+    def palindromePath(self, n: int, edges: List[List[int]], s: str, queries: List[str]) -> List[bool]:
         # 루트→x 경로의 문자 비트 XOR(pre)을 오일러 투어 + 펜윅 트리로 관리하고, u-v 경로 마스크는 pre[u]^pre[v]^bit(lca)로 복원해 홀수 개 문자가 1종 이하인지 확인
         # 시간 복잡도: O((n + q) log n)
         adj = [[] for _ in range(n)]

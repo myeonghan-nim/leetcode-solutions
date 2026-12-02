@@ -1,5 +1,5 @@
 class Solution:
-    def numOfSubarrays(self, arr: list[int]) -> int:
+    def numOfSubarrays(self, arr: List[int]) -> int:
         # 구간 합이 홀수라는 것은 양 끝 누적 합의 홀짝이 다르다는 뜻이므로, 홀수 누적 합 개수 × 짝수 누적 합 개수가 답이다
         # 시간 복잡도: O(n)
         parity = odd_count = 0

@@ -1,5 +1,5 @@
 class Solution:
-    def maxAlternatingSum(self, nums: list[int]) -> int:
+    def maxAlternatingSum(self, nums: List[int]) -> int:
         squares = [x * x for x in nums]
         k = len(squares) // 2
         total = sum(squares)

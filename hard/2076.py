@@ -1,5 +1,5 @@
 class Solution:
-    def friendRequests(self, n: int, restrictions: list[list[int]], requests: list[list[int]]) -> list[bool]:
+    def friendRequests(self, n: int, restrictions: List[List[int]], requests: List[List[int]]) -> List[bool]:
         # 친구 그룹을 유니온-파인드로 묶고, 그룹 대표마다 '합치면 안 되는 그룹의 대표' 집합을 들고 다닌다. 요청은 상대 대표가 그 집합에 있는지만 보면 되고, 합칠 때는 작은 집합을 큰 집합으로 옮긴다
         # 시간 복잡도: O(n + (r + q) log n), r = len(restrictions), q = len(requests)
         parent = list(range(n))

@@ -1,5 +1,5 @@
 class Solution:
-    def countServers(self, grid: list[list[int]]) -> int:
+    def countServers(self, grid: List[List[int]]) -> int:
         # 행별·열별 서버 수를 먼저 세고, 자기 행 또는 자기 열에 서버가 2대 이상인 서버만 센다
         # 시간 복잡도: O(m*n)
         rows = [sum(row) for row in grid]

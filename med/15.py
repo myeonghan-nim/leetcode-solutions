@@ -1,5 +1,5 @@
 class Solution:
-    def threeSum(self, nums: list[int]) -> list[list[int]]:
+    def threeSum(self, nums: List[int]) -> List[List[int]]:
         # 정렬한 뒤 가장 작은 수를 하나 고정하고, 나머지 두 수는 양 끝에서 좁혀 오는 투 포인터로 찾는다. 같은 값은 건너뛰어 중복 삼중쌍을 막는다
         # 시간 복잡도: O(n^2)
         nums.sort()
