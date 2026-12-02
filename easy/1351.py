@@ -1,12 +1,14 @@
 class Solution:
     def countNegatives(self, grid: List[List[int]]) -> int:
-        # 각 행은 내림차순이므로 뒤에서부터 음수를 세다가 0 이상을 만나면 그 행은 멈춘다
-        # 시간 복잡도: O(m·n) 최악 — 전부 음수인 경우
+        # 행과 열이 모두 내림차순이므로 오른쪽 위에서 출발해, 음수면 그 열의 아래쪽이 전부 음수이니 한꺼번에 세고 왼쪽으로, 아니면 아래로 내려간다
+        # 시간 복잡도: O(m + n)
+        m, n = len(grid), len(grid[0])
         count = 0
-        for row in grid:
-            for c in row[::-1]:
-                if c < 0:
-                    count += 1
-                else:
-                    break
+        row, col = 0, n - 1
+        while row < m and col >= 0:
+            if grid[row][col] < 0:
+                count += m - row
+                col -= 1
+            else:
+                row += 1
         return count

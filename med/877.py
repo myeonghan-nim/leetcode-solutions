@@ -1,10 +1,5 @@
 class Solution:
     def stoneGame(self, piles: List[int]) -> bool:
-        # dp[i] = 구간 [i, i+length-1]에서 선공이 후공보다 더 가져가는 돌의 차이. 1차원 배열을 길이 순으로 갱신해 공간을 줄인다
-        # 시간 복잡도: O(n^2)
-        n = len(piles)
-        dp = piles[:]
-        for length in range(2, n + 1):
-            for i in range(n - length + 1):
-                dp[i] = max(piles[i] - dp[i + 1], piles[i + length - 1] - dp[i])
-        return dp[0] > 0
+        # 돌무더기 수가 짝수라 선공은 짝수 번째만, 또는 홀수 번째만 모두 가져갈 수 있다. 전체 합이 홀수라 둘 중 한쪽이 반드시 더 크므로 선공이 항상 이긴다
+        # 시간 복잡도: O(1)
+        return True
