@@ -1,7 +1,3 @@
-from collections import deque
-from typing import List
-
-
 class Solution:
     def minMoves(self, classroom: List[str], energy: int) -> int:
         # 상태를 (행, 열, 주운 쓰레기 비트마스크)로 두고 이동 횟수 순으로 BFS. 같은 상태를 더 많은 에너지로 다시 방문할 때만 확장해 가지치기한다

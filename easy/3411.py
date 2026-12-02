@@ -1,6 +1,3 @@
-from math import isqrt
-
-
 class Solution:
     def maxLength(self, nums: List[int]) -> int:
         maximum = max(nums)

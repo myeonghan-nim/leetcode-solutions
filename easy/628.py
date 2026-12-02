@@ -1,6 +1,3 @@
-from heapq import nlargest, nsmallest
-
-
 class Solution:
     def maximumProduct(self, nums: List[int]) -> int:
         # 세 수의 곱이 최대인 경우는 '가장 큰 세 수' 또는 '가장 작은 두 음수 × 가장 큰 수' 둘 중 하나이다
