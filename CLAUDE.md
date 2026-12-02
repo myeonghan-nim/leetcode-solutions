@@ -14,10 +14,18 @@ All user-facing text in Korean (reports, progress, questions, Bash descriptions)
 2. 주석 한 줄은 180자까지로 보고, 180자 안이면 여러 줄로 쪼개지 않는다.
 3. 코드 스멜(오타, 내장 이름 가림, 죽은 분기)과 파이썬답지 않은 이름은 고친다. 더 빠른 최적해가 있으면 그것으로 바꾼다.
 
+## 기록과 주석
+
+풀이 문체 1번이 정한 핵심 아이디어 줄과 시간 복잡도 줄은 코드가 보여 주지 못하는 내용이므로 아래 주석 규칙에서도 그대로 둔다.
+em dash 금지는 주석에도 적용한다.
+
+- Report style: complete natural Korean sentences with tables and `-` lists; no walls of prose, no semicolon-chained or chopped fragments, no em dash, no Hanja shorthand (比). Only what matters, short. This holds for documents written into a repo (decision records, READMEs) too: state the decision, the numbers that decide it and the caveats once, and leave detail to the evidence file it cites.
+- Comments: comment only what the code cannot show (reason, invariant, decision reference, risk). Never restate the code, repeat one sentence at several call sites, or state the same thing in two places. Before committing, list the added comment and docstring lines from the staged diff and delete those that fail this.
+
 ## LeetCode 관례
 
-- 메서드 이름(camelCase)과 매개변수 이름은 LeetCode가 정한 서명이므로 바꾸지 않는다. 지역 변수와 내부 헬퍼만 snake_case로 쓴다.
-- `List`, `Optional`, `ListNode`, `deque` 같은 이름은 LeetCode가 미리 가져와 주므로 파일에 import를 넣지 않는다. ruff의 F821 경고는 의도한 것이다.
+- 메서드 이름(camelCase), 매개변수 이름, 타입 힌트(`List[int]`)는 LeetCode가 정한 서명이므로 바꾸지 않는다. 지역 변수와 내부 헬퍼만 snake_case로 쓴다.
+- `List`, `Optional`, `ListNode`, `deque`와 `collections`, `heapq`, `bisect`, `math`의 이름은 LeetCode가 미리 가져와 주므로 파일에 import를 넣지 않는다. ruff의 F821 경고는 의도한 것이다.
 - `pyproject.toml`의 ruff 설정은 lint(Q000, 큰따옴표)와 format(quote-style single)이 서로 어긋난다. 따옴표는 건드리지 않는다.
 
 ## 검증
