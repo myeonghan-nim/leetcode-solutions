@@ -3,7 +3,7 @@ class Solution:
         # 친구 그룹을 유니온-파인드로 묶고, 그룹 대표마다 '합치면 안 되는 그룹의 대표' 집합을 들고 다닌다. 요청은 상대 대표가 그 집합에 있는지만 보면 되고, 합칠 때는 작은 집합을 큰 집합으로 옮긴다
         # 시간 복잡도: O(n + (r + q) log n), r = len(restrictions), q = len(requests)
         parent = list(range(n))
-        banned = [set() for _ in range(n)]  # banned[대표] = 이 그룹과 합치면 안 되는 그룹의 대표들 (항상 양방향으로 유지)
+        banned = [set() for _ in range(n)]  # 금지 관계는 항상 양방향으로 유지한다
         for x, y in restrictions:
             banned[x].add(y)
             banned[y].add(x)

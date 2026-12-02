@@ -14,7 +14,7 @@ class Solution:
             mirror = 2 * center - i
 
             if i < right:
-                radius[i] = min(right - i, radius[mirror])  # 오른쪽 경계까지의 거리와 거울 위치의 반지름 중 작은 값부터 시작
+                radius[i] = min(right - i, radius[mirror])
 
             while t[i + radius[i] + 1] == t[i - radius[i] - 1]:
                 radius[i] += 1

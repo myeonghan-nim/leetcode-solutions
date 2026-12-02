@@ -1,5 +1,7 @@
 class Solution:
     def resultArray(self, nums: List[int], k: int, queries: List[List[int]]) -> List[int]:
+        # 세그먼트 트리. 각 노드에 구간 전체 곱의 나머지와 '접두사 곱의 나머지가 r인 접두사 수' 배열을 둔다. 합칠 때 오른쪽 자식의 접두사에는 왼쪽 전체 곱이 곱해지므로 나머지를 옮겨서 더한다
+        # 시간 복잡도: O((n + q log n)·k)
         n = len(nums)
         tree = [None] * (4 * n)
 

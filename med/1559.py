@@ -12,7 +12,7 @@ class Solution:
             visited[i][j] = True
             for di, dj in [(0, 1), (0, -1), (1, 0), (-1, 0)]:
                 ni, nj = i + di, j + dj
-                if 0 <= ni < m and 0 <= nj < n and grid[ni][nj] == grid[i][j] and (ni != pi or nj != pj):  # 바로 직전 칸으로 되돌아가는 것은 순환이 아니다
+                if 0 <= ni < m and 0 <= nj < n and grid[ni][nj] == grid[i][j] and (ni != pi or nj != pj):
                     if dfs(ni, nj, i, j):
                         return True
 

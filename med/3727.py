@@ -1,5 +1,7 @@
 class Solution:
     def maxAlternatingSum(self, nums: List[int]) -> int:
+        # 제곱값 중 작은 n // 2개를 빼는 자리에, 나머지를 더하는 자리에 두면 최대다. 정렬 대신 중앙값의 중앙값 선택으로 k번째로 작은 값을 찾아, 그보다 작은 값은 모두 빼고 같은 값은 모자란 개수만큼만 뺀다
+        # 시간 복잡도: O(n)
         squares = [x * x for x in nums]
         k = len(squares) // 2
         total = sum(squares)

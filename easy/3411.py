@@ -1,5 +1,7 @@
 class Solution:
     def maxLength(self, nums: List[int]) -> int:
+        # 길이 2는 항상 성립하고, 길이 3 이상은 원소끼리 모두 서로소여야 곱 = lcm × gcd가 된다. 최소 소인수 체로 소인수를 구해, 같은 소인수가 창 안에 두 번 나오지 않게 슬라이딩 윈도우를 민다
+        # 시간 복잡도: O(M log log M + n log M) (M은 최댓값)
         maximum = max(nums)
 
         spf = list(range(maximum + 1))

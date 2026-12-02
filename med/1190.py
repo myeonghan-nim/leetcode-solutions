@@ -16,7 +16,7 @@ class Solution:
         i, step = 0, 1
         while i < n:
             if s[i] in '()':
-                i = pair[i]  # 짝으로 점프한 뒤 반대 방향으로 진행하면 괄호 안을 뒤집어 읽는 효과
+                i = pair[i]
                 step = -step
             else:
                 result.append(s[i])

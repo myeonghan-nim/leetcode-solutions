@@ -11,7 +11,7 @@ class Solution:
         i = 0
         while i < n:
             t = ord(target[i]) - 97
-            if any(cnt[c] for c in range(t + 1, 26)):  # 이 자리에서 target보다 커질 수 있는 마지막 위치를 기록
+            if any(cnt[c] for c in range(t + 1, 26)):
                 best = i
             if cnt[t] == 0:  # target[i]와 같은 글자가 없으면 더 이상 접두사를 맞출 수 없다
                 break

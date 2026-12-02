@@ -6,8 +6,8 @@ class Solution:
             if not node:
                 return 0
 
-            number = number * 2 + node.val  # 이진수 끝에 비트 하나를 붙이는 것과 같다
-            if not (node.left or node.right):  # 리프
+            number = number * 2 + node.val
+            if not (node.left or node.right):
                 return number
 
             return sum_paths(node.left, number) + sum_paths(node.right, number)

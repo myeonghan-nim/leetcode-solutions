@@ -1,5 +1,7 @@
 class Solution:
     def minimumChanges(self, s: str, k: int) -> int:
+        # cost[l][r] = s[l:r]을 세미 팰린드롬으로 만드는 최소 변경 수. 주기 d마다 길이를 d씩 늘리며 양 끝 d글자 블록의 불일치 수(누적합)에 안쪽 구간의 값을 더한다. 그 뒤 분할 DP로 k조각의 최소 합을 구한다
+        # 시간 복잡도: O(n^2 log n + k·n^2)
         n = len(s)
         INF = n + 1
 

@@ -14,7 +14,7 @@ class Solution:
             pref[node] = pref[lc]
             suf[node] = suf[rc]
             best[node] = max(best[lc], best[rc])
-            if arr[mid] == arr[mid + 1]:  # 왼쪽 자식의 끝과 오른쪽 자식의 시작이 같은 문자면 이어진다
+            if arr[mid] == arr[mid + 1]:
                 best[node] = max(best[node], suf[lc] + pref[rc])
                 if pref[lc] == left_len:
                     pref[node] = left_len + pref[rc]

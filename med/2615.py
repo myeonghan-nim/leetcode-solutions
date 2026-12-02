@@ -10,7 +10,7 @@ class Solution:
         for i in range(n):
             num = nums[i]
             if num in count:
-                ans[i] += count[num] * i - sum_so_far[num]  # 왼쪽의 같은 값들과의 거리 합 = i × 개수 - 인덱스 합
+                ans[i] += count[num] * i - sum_so_far[num]
             count[num] = count.get(num, 0) + 1
             sum_so_far[num] = sum_so_far.get(num, 0) + i
 

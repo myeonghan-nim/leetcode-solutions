@@ -30,4 +30,4 @@ class Solution:
             delta[root][s] += 1
             delta[root][t] -= 1  # 그룹 안에서 source에는 있고 target에는 없는 값의 개수가 양수로 남는다
 
-        return sum(v for counter in delta.values() for v in counter.values() if v > 0)  # 양수만 더하면 짝을 못 찾는 위치 수
+        return sum(v for counter in delta.values() for v in counter.values() if v > 0)

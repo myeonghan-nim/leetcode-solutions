@@ -13,6 +13,6 @@ class Solution:
             i += 1
         value = 0
         while i < n and '0' <= s[i] <= '9':
-            value = value * 10 + ord(s[i]) - ord('0')  # int()를 쓰지 않고 문자 코드의 차이로 숫자 값을 얻는다
+            value = value * 10 + ord(s[i]) - ord('0')
             i += 1
         return max(-(2**31), min(2**31 - 1, sign * value))  # 파이썬 정수는 넘치지 않으므로 다 읽은 뒤 한 번만 자르면 된다

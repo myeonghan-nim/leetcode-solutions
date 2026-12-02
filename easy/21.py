@@ -14,6 +14,6 @@ class Solution:
                 list2 = list2.next
             current = current.next
 
-        current.next = list1 or list2  # 남은 쪽(둘 다 None이면 None)을 그대로 붙인다
+        current.next = list1 or list2
 
         return dummy.next

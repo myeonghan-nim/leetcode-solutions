@@ -14,5 +14,5 @@ class Solution:
                 trailing_ones += 1
                 tmp >>= 1
 
-            ans.append(n - (1 << (trailing_ones - 1)))  # 연속된 1 블록의 최상위 비트를 끈다
+            ans.append(n - (1 << (trailing_ones - 1)))
         return ans
