@@ -34,7 +34,7 @@ All user-facing text in Korean (reports, progress, questions, Bash descriptions)
 
 ## 커밋
 
-커밋은 의미 단위(feat, fix, perf, refactor, docs)로 나누고, 새 풀이는 `feat: add <문제 번호> solution`으로 쓴다.
+커밋은 의미 단위(feat, fix, perf, refactor, style, build, docs)로 나누고, 새 풀이는 `feat: add <문제 번호> solution`으로 쓴다.
 커밋과 푸시는 사용자가 명시적으로 요청할 때만 하고, 요청이 없으면 커밋할지 묻지도 않는다.
 메시지 형식은 아래와 같다.
 
