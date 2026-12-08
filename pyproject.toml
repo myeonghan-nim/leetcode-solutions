@@ -18,9 +18,17 @@ Repository = "https://github.com/myeonghan-nim/leetcode-solutions"
 [tool.ruff]
 line-length = 180
 target-version = "py39"
+# LeetCode가 미리 가져와 주는 이름
+builtins = [
+    "List", "Optional", "ListNode", "TreeNode",
+    "Counter", "defaultdict", "deque",
+    "heapify", "heappush", "heappop", "nlargest", "nsmallest",
+    "bisect_left", "bisect_right",
+    "math", "inf", "gcd", "lcm", "isqrt", "prod",
+]
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "B", "Q"]
+select = ["E", "F", "I", "B"]
 ignore = ["E203", "E501"] # E203: whitespace before ':', E501: line too long
 
 [tool.ruff.format]
