@@ -39,6 +39,9 @@ em dash 금지는 주석에도 적용한다.
 
 One line `<type>: <message>` + `Co-Authored-By` trailer only. No body, no other footers; breaking change = `<type>!:`. Conventional Commits types; message in English, lowercase, imperative, readable without session context (no `R1`, `Phase 2`).
 
+커밋과 푸시는 사용자가 명시적으로 요청할 때만 한다.
+요청이 없으면 작업을 마칠 때 커밋할지 묻지도 않는다.
+
 ## 코딩 원칙
 
 아래 원칙이 위의 풀이 문체나 LeetCode 관례와 부딪히면 풀이 규칙을 따른다.
