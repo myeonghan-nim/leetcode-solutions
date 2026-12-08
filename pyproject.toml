@@ -5,10 +5,7 @@ description = "My LeetCode solutions in Python"
 authors = [
     { email = "hannim0828@gmail.com" }
 ]
-dependencies = [
-    "uv",
-    "ruff",
-]
+dependencies = []
 requires-python = ">=3.9"
 readme = "README.md"
 license = { text = "MIT" }
@@ -18,10 +15,6 @@ keywords = ["leetcode", "python", "algorithms"]
 Homepage = "https://github.com/myeonghan-nim/leetcode-solutions"
 Repository = "https://github.com/myeonghan-nim/leetcode-solutions"
 
-[build-system]
-requires = ["setuptools>=61.0"]
-build-backend = "setuptools.build_meta"
-
 [tool.ruff]
 line-length = 180
 target-version = "py39"
@@ -30,10 +23,12 @@ target-version = "py39"
 select = ["E", "F", "I", "B", "Q"]
 ignore = ["E203", "E501"] # E203: whitespace before ':', E501: line too long
 
-[tool.ruff.lint.isort]
-known-first-party = ["leetcode_solutions"]
-
 [tool.ruff.format]
 quote-style = "single"
 indent-style = "space"
 line-ending = "auto"
+
+[dependency-groups]
+dev = [
+    "ruff==0.15.10",
+]
