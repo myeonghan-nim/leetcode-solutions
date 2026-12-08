@@ -1,7 +1,7 @@
 class Solution:
     def combinationSum2(self, candidates: List[int], target: int) -> List[List[int]]:
         # 후보를 정렬하고 앞에서부터 하나씩 골라 가는 백트래킹이다. 같은 자리에서 같은 값을 두 번 시작점으로 삼지 않으면, 값이 같은 후보가 여럿 있어도 같은 조합이 두 번 나오지 않는다
-        # 시간 복잡도: 최악 O(2^n), 후보마다 넣거나 빼는 두 가지 경우가 있다
+        # 시간 복잡도: O(2^n)
         candidates.sort()
         result = []
         chosen = []

@@ -1,7 +1,7 @@
 class Solution:
     def solveSudoku(self, board: List[List[str]]) -> None:
         # 행, 열, 상자마다 이미 쓴 숫자를 집합으로 들고 백트래킹한다. 매번 넣을 수 있는 숫자가 가장 적은 빈칸부터 채우면 잘못된 가지가 일찍 막혀서, 칸 순서대로 채울 때보다 탐색이 크게 줄어든다
-        # 시간 복잡도: 최악 O(9^m), m = 빈칸 수. 실제로는 후보가 적은 칸부터 고르는 덕분에 훨씬 적게 탐색한다
+        # 시간 복잡도: O(9^m), m = 빈칸 수
         rows = [set() for _ in range(9)]
         columns = [set() for _ in range(9)]
         boxes = [set() for _ in range(9)]
