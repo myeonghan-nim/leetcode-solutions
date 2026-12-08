@@ -28,4 +28,4 @@ class Solution:
                 best_radius = radius[i]
 
         start = (best_center - best_radius) // 2
-        return s[start:start + best_radius]
+        return s[start : start + best_radius]

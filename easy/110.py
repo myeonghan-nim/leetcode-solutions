@@ -14,4 +14,5 @@ class Solution:
             if abs(left_height - right_height) > 1:
                 return -1
             return max(left_height, right_height) + 1
+
         return height_or_unbalanced(root) != -1

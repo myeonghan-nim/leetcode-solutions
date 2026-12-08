@@ -32,7 +32,7 @@ select = ["E", "F", "I", "B"]
 ignore = ["E203", "E501"] # E203: whitespace before ':', E501: line too long
 
 [tool.ruff.format]
-quote-style = "single"
+quote-style = "preserve"
 indent-style = "space"
 line-ending = "auto"
 

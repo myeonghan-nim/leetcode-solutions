@@ -11,7 +11,7 @@ class Solution:
             index = 0
             min_open_duration = float("inf")
             for finish_time in first_finish_times:  # 종료 시각 이전에 열린 기구는 바로 탈 수 있으므로 소요 시간이 가장 짧은 것을 고른다
-                while (index < len(second_rides) and second_rides[index][0] <= finish_time):
+                while index < len(second_rides) and second_rides[index][0] <= finish_time:
                     min_open_duration = min(min_open_duration, second_rides[index][1])
                     index += 1
 

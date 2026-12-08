@@ -15,7 +15,7 @@ class Solution:
 
             medians = []
             for i in range(0, len(values), 5):
-                group = sorted(values[i:i + 5])
+                group = sorted(values[i : i + 5])
                 medians.append(group[len(group) // 2])
 
             pivot = select(medians, len(medians) // 2)

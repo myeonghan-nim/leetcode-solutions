@@ -15,7 +15,7 @@ class Solution:
             if min_idx + 2 < len(nums) and nums[min_idx + 1] > nums[min_idx + 2]:
                 bad -= 1
 
-            nums[min_idx:min_idx + 2] = [nums[min_idx] + nums[min_idx + 1]]
+            nums[min_idx : min_idx + 2] = [nums[min_idx] + nums[min_idx + 1]]
 
             if min_idx > 0 and nums[min_idx - 1] > nums[min_idx]:
                 bad += 1

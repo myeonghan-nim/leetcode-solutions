@@ -11,4 +11,5 @@ class Solution:
                 return number
 
             return sum_paths(node.left, number) + sum_paths(node.right, number)
+
         return sum_paths(root, 0)
