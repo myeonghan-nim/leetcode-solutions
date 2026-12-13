@@ -4,7 +4,7 @@ class Solution:
         # 시간 복잡도: O(n)
         n, k = len(nums), nums[0]
         if all(nums[i] == (k + i) % n for i in range(n)):
-            return min((n - k) % n, k + 2)  # 왼쪽으로 n-k번 회전 vs 뒤집고 k번 회전 뒤 다시 뒤집기
+            return min((n - k) % n, k + 2)  # 왼쪽으로 n-k번 회전하기와, 뒤집고 k번 회전한 뒤 다시 뒤집기 중 적은 쪽
         if all(nums[i] == (k - i) % n for i in range(n)):
-            return min(k + 2, n - k)  # k+1번 회전해 완전 내림차순을 만들고 뒤집기 vs 먼저 뒤집고 n-k-1번 회전
+            return min(k + 2, n - k)  # k+1번 회전해 완전 내림차순을 만들고 뒤집기와, 먼저 뒤집고 n-k-1번 회전하기 중 적은 쪽
         return -1

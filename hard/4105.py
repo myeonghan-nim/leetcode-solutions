@@ -1,6 +1,6 @@
 class Solution:
     def repeatedStringMatch(self, a: str, b: str, x: int, y: int) -> bool:
-        # 긴 문자열을 만들지 않고 b * y의 앞 len(a) + len(b)글자만 a의 반복 안에서 찾는다. 이만큼이 맞으면 두 주기를 함께 갖는 문자열은 더 짧은 공통 주기를 갖는다는 성질(Fine-Wilf 정리)로 나머지도 전부 맞는다
+        # 긴 문자열을 만들지 않고 b * y의 앞 len(a) + len(b)글자만 a의 반복 안에서 찾는다. 이만큼이 맞으면 두 주기를 함께 갖는 문자열은 더 짧은 공통 주기를 갖는다는 성질(파인-윌프 정리)로 나머지도 전부 맞는다
         # 시간 복잡도: O(len(a) + len(b))
         total_a, total_b = len(a) * x, len(b) * y
         if total_b > total_a:
