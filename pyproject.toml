@@ -25,6 +25,7 @@ builtins = [
     "heapify", "heappush", "heappop", "nlargest", "nsmallest",
     "bisect_left", "bisect_right",
     "math", "inf", "gcd", "lcm", "isqrt", "prod",
+    "isBadVersion", "guess",
 ]
 
 [tool.ruff.lint]
