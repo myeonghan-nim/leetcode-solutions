@@ -38,7 +38,7 @@ All user-facing text in Korean (reports, progress, questions, Bash descriptions)
 커밋과 푸시는 사용자가 명시적으로 요청할 때만 하고, 요청이 없으면 커밋할지 묻지도 않는다.
 메시지 형식은 아래와 같다.
 
-One line `<type>: <message>` + `Co-Authored-By` trailer only. No body, no other footers; breaking change = `<type>!:`. Conventional Commits types; message in English, lowercase, imperative, readable without session context (no `R1`, `Phase 2`).
+One line `<type>: <message>` + `Co-Authored-By` trailer only. No body, no other footers; breaking change = `<type>!:`. Conventional Commits types; message in English, lowercase, imperative, readable without session context (no `R1`, `Phase 2`). One commit carries one meaning: split by unit (a rule change, a tool with its test, a skill, a vendored plugin), and a rule carried in several files changes in one commit. Show the groups as a table before committing; the split and the table apply to a first import too.
 
 ## 코딩 원칙
 
