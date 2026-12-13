@@ -16,7 +16,7 @@ Claude and Codex both follow these. Keep the rule lines word for word.
 
 ## Solution style
 
-1. Comments are in Korean, with no em dash. A Python method opens with a key-idea line, then `# 시간 복잡도: O(...)`; inline comments go only on non-obvious lines. SQL (`--`) and Bash (`#`) solutions keep only the key-idea line at the top. The "Comments" rule never removes these lines.
+1. Comments are in Korean, with no em dash. A Python method opens with a key-idea line, then a time-complexity line worded as in the existing solutions and ending in `O(...)`; inline comments go only on non-obvious lines. SQL (`--`) and Bash (`#`) solutions keep only the key-idea line at the top. The "Comments" rule never removes these lines.
 2. A comment line may run to 180 characters; within that, do not split it.
 3. Fix code smells (typos, shadowed built-ins, dead branches) and unpythonic names, and switch to a faster optimal solution when one exists, even where "Surgical Changes" would leave working code alone.
 
