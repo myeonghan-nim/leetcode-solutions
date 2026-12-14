@@ -5,7 +5,7 @@ File locations and names follow README.md.
 
 ## Working rules
 
-Claude and Codex both follow these. Keep the rule lines word for word.
+Claude follows these. Keep the rule lines word for word.
 
 - Reply language: All user-facing text in Korean (reports, progress, questions, Bash descriptions). Re-check after context compaction, where English drift recurs. Code, paths, commands, identifiers stay as-is.
 - Report style: complete natural Korean sentences with tables and `-` lists; no walls of prose, no semicolon-chained or chopped fragments, no em dash, no Hanja shorthand (比). Only what matters, short. This holds for documents written into a repo (decision records, READMEs) too: state the decision, the numbers that decide it and the caveats once, and leave detail to the evidence file it cites.
@@ -48,4 +48,3 @@ Claude and Codex both follow these. Keep the rule lines word for word.
 
 - Move a correction the user gives twice into this file; keep a first-time one in memory only, and delete the memory once moved.
 - Do not record when or why a rule changed.
-- When `AGENTS.md` changes, update the lines here that it points to, and the reverse.
