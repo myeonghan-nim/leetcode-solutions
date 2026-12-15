@@ -62,5 +62,6 @@ When changing code:
 
 ## Harness
 
+- Harness files (`CLAUDE.md`, `.claude/`, `.githooks/`) are written in English; Korean stays only in words the user says, comment text written into solutions and quoted labels.
 - Move a correction the user gives twice into this file; keep a first-time one in memory only, and delete the memory once moved.
 - Do not record when or why a rule changed.
