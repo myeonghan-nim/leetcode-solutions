@@ -1,0 +1,8 @@
+#!/bin/sh
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+# shortcut: checks the working tree, not the staged snapshot; stash unstaged changes first if partial staging becomes common
+uv run ruff check . && uv run ruff format --check . || {
+  echo "Commit blocked: run uv run ruff check --fix . and uv run ruff format ." >&2
+  exit 1
+}

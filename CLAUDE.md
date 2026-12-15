@@ -54,6 +54,7 @@ When changing code:
 - A new solution is verified by the user's LeetCode submission; do nothing more.
 - When changing an existing solution's logic, confirm identical results by brute-force comparison in a temp folder outside the repo before committing.
 - Before committing, run `uv run ruff check .` and `uv run ruff format .`.
+  `.githooks/pre-commit` blocks a commit that fails either; enable it once per machine with `git config core.hooksPath .githooks`.
 
 ## Commits
 
