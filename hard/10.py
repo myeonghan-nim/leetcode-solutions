@@ -1,7 +1,7 @@
 class Solution:
     def isMatch(self, s: str, p: str) -> bool:
-        # matched[i][j]를 s[i:]와 p[j:]의 일치 여부로 두고 뒤에서부터 채운다. 다음 글자가 '*'이면 현재 원소를 0번 쓰거나(j + 2), 첫 글자가 맞을 때 s만 한 글자 넘기고 같은 원소를 다시 쓴다(i + 1)
-        # 시간 복잡도: O(m * n), m = len(s), n = len(p)
+        # matched[i][j]를 s[i:]와 p[j:]의 일치 여부로 두고 뒤에서부터 채운다. 다음 글자가 '*'이면 현재 원소를 0번 쓰거나(j + 2), 첫 글자가 맞을 때 s만 한 글자 넘기고 같은 원소를 다시 쓴다(i + 1). m은 len(s), n은 len(p)이다
+        # 시간 복잡도: O(m * n)
         m, n = len(s), len(p)
         matched = [[False] * (n + 1) for _ in range(m + 1)]
         matched[m][n] = True

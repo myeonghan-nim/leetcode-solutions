@@ -1,7 +1,7 @@
 class Solution:
     def rangeWeightedSum(self, nums: List[int], queries: List[List[int]]) -> List[int]:
-        # 가중치에서 구간 시작점을 떼어 낸다: Σ(i - l + 1)·nums[i] = Σ(i + 1)·nums[i] - l·Σnums[i]. 두 합을 펜윅 트리 두 개로 관리하면 값 변경과 구간 질의가 모두 O(log n)이다
-        # 시간 복잡도: O((n + q) log n), q = len(queries)
+        # 가중치에서 구간 시작점을 떼어 낸다: Σ(i - l + 1)·nums[i] = Σ(i + 1)·nums[i] - l·Σnums[i]. 두 합을 펜윅 트리 두 개로 관리하면 값 변경과 구간 질의가 모두 O(log n)이다. q는 len(queries)이다
+        # 시간 복잡도: O((n + q) log n)
         n = len(nums)
         plain = [0] * (n + 1)
         weighted = [0] * (n + 1)  # 원소가 nums[i]가 아니라 (i + 1)·nums[i]인 트리

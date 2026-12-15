@@ -1,7 +1,7 @@
 class Solution:
     def earliestActivationTimes(self, n: int, edges: List[List[int]], requiredSignals: List[int]) -> List[int]:
-        # 다익스트라처럼 신호 도착을 시간순으로 꺼내며 노드마다 도착 횟수를 센다. 노드는 신호를 한 번만 보내므로 같은 (u, v) 간선은 가장 짧은 지연만 남겨, 도착 횟수가 곧 서로 다른 이웃 수가 되게 한다
-        # 시간 복잡도: O(n + e log e), e = len(edges)
+        # 다익스트라처럼 신호 도착을 시간순으로 꺼내며 노드마다 도착 횟수를 센다. 노드는 신호를 한 번만 보내므로 같은 (u, v) 간선은 가장 짧은 지연만 남겨, 도착 횟수가 곧 서로 다른 이웃 수가 되게 한다. e는 len(edges)다
+        # 시간 복잡도: O(n + e log e)
         min_delay = {}
         for u, v, delay in edges:
             min_delay[u, v] = min(delay, min_delay.get((u, v), delay))

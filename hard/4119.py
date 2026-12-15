@@ -1,7 +1,7 @@
 class Solution:
     def minSetBits(self, nums: List[int], k: int) -> int:
-        # y가 유효하다는 것은 어떤 구간 AND 값도 y가 고르지 않은 비트들 안에 통째로 들어가지 않는다는 뜻이다. 값이 17비트 이하이므로 '이 마스크의 부분집합인 AND 값이 있는가'를 부분집합 DP로 모든 마스크에 대해 구한다
-        # 시간 복잡도: O(n + b·2^b), b = max(nums)의 비트 수
+        # y가 유효하다는 것은 어떤 구간 AND 값도 y가 고르지 않은 비트들 안에 통째로 들어가지 않는다는 뜻이다. 값이 17비트 이하이므로 '이 마스크의 부분집합인 AND 값이 있는가'를 부분집합 DP로 모든 마스크에 대해 구한다. b는 max(nums)의 비트 수다
+        # 시간 복잡도: O(n + b·2^b)
         n = len(nums)
         prefix = nums[:]  # prefix[i] = 길이 k 블록의 시작부터 i까지의 AND
         for i in range(1, n):

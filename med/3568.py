@@ -1,7 +1,7 @@
 class Solution:
     def minMoves(self, classroom: List[str], energy: int) -> int:
-        # 상태를 (행, 열, 주운 쓰레기 비트마스크)로 두고 이동 횟수 순으로 BFS. 같은 상태를 더 많은 에너지로 다시 방문할 때만 확장해 가지치기한다
-        # 시간 복잡도: O(m·n·2^L·(m·n)) (최악, L은 쓰레기 수이며 최대 10)
+        # 상태를 (행, 열, 주운 쓰레기 비트마스크)로 두고 이동 횟수 순으로 BFS. 같은 상태를 더 많은 에너지로 다시 방문할 때만 확장해 가지치기한다. 복잡도는 최악의 경우이고, L은 쓰레기 수로 최대 10이다
+        # 시간 복잡도: O(m·n·2^L·(m·n))
         m, n = len(classroom), len(classroom[0])
         litter = {}
         for i in range(m):

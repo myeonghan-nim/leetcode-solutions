@@ -1,7 +1,7 @@
 class Solution:
     def sortItems(self, n: int, m: int, group: List[int], beforeItems: List[List[int]]) -> List[int]:
-        # 그룹 없는 아이템마다 혼자 쓰는 새 그룹을 주고, 아이템 그래프와 그룹 그래프를 각각 위상 정렬한다. 아이템 순서대로 그룹별 통에 담은 뒤 통을 그룹 순서대로 이어 붙인다
-        # 시간 복잡도: O(n + m + e), e = beforeItems에 담긴 관계의 수
+        # 그룹 없는 아이템마다 혼자 쓰는 새 그룹을 주고, 아이템 그래프와 그룹 그래프를 각각 위상 정렬한다. 아이템 순서대로 그룹별 통에 담은 뒤 통을 그룹 순서대로 이어 붙인다. e는 beforeItems에 담긴 관계의 수다
+        # 시간 복잡도: O(n + m + e)
         group_of = group[:]
         group_count = m
         for item in range(n):
