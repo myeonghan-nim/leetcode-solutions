@@ -19,7 +19,7 @@ Repository = "https://github.com/myeonghan-nim/leetcode-solutions"
 line-length = 180
 target-version = "py311"
 builtins = [
-    "List", "Optional", "ListNode", "TreeNode",
+    "List", "Optional", "ListNode", "TreeNode", "Node",
     "Counter", "defaultdict", "deque",
     "heapify", "heappush", "heappop", "nlargest", "nsmallest",
     "bisect_left", "bisect_right",
